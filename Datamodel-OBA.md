@@ -1,2 +1,2 @@
 We hebben allemaal een datamodel gemaakt van onze pagina en dit gezamenlijk bij elkaar gevoegd:
-https://github.com/Trisjan/lose-your-head-the-client-case/wiki/ontwerpen#data-model
+![image](https://github.com/IvarSchuyt/lose-your-head-content-first/assets/112855849/1e08ab29-cae5-471b-b904-78dd010dabc3)
